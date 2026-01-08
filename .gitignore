@@ -1,0 +1,59 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+cloud/node_modules/
+
+# Logs
+logs/
+*.log
+
+# State files
+state/
+
+# MongoDB data
+data/
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Secrets and keys
+*.pem
+*.key
+*.cert
+secrets/
+keys/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build files
+dist/
+build/
+*.min.js
+*.min.css
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Pulsar data
+pulsar-data/
+
+# Certbot certificates
+certbot/
